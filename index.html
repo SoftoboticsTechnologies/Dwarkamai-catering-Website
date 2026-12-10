@@ -332,33 +332,6 @@ img{height:auto}
         </div>
       </div>
     </article>
-    <div data-reveal="" style="display:flex;align-items:center;gap:16px">
-      <span style="height:1px;flex:1;background:#f7d3a8"></span>
-      <h3 style="margin:0;font-family:'Rozha One',serif;font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.15;white-space:nowrap">🍗 Non-Veg Packages</h3>
-      <span style="height:1px;flex:1;background:#f7d3a8"></span>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;align-items:stretch">
-      <sc-for list="{{ nonVegPackages }}" as="p" hint-placeholder-count="3">
-        <article data-reveal="" style="background:#fff;border:1px solid #f6e3cc;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s" style-hover="transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(11,46,89,.45)">
-          <div style="height:6px;background:{{ p.accent }}"></div>
-          <div style="padding:24px 24px 20px;display:flex;flex-direction:column;gap:14px;border-bottom:1px dashed #f7d3a8">
-            <div style="display:flex;align-items:center;gap:12px">
-              <span aria-hidden="true" style="width:44px;height:44px;border-radius:14px;background:{{ p.soft }};display:flex;align-items:center;justify-content:center;font-size:22px;flex:none">{{ p.emoji }}</span>
-              <h3 style="margin:0;font-family:'Rozha One',serif;font-weight:400;font-size:22px;line-height:1.15">{{ p.name }}</h3>
-            </div>
-          </div>
-          <ul style="margin:0;padding:20px 24px;list-style:none;display:flex;flex-direction:column;gap:9px;flex:1">
-            <sc-for list="{{ p.items }}" as="it" hint-placeholder-count="9">
-              <li style="display:flex;gap:10px;font-size:14.5px;line-height:1.45"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{ p.accent }}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"></path></svg>{{ it }}</li>
-            </sc-for>
-          </ul>
-          <div style="padding:0 24px 24px;display:flex;flex-direction:column;gap:10px">
-            <a href="{{ p.wa }}" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:10px;background:{{ p.accent }};color:#fff;padding:13px;border-radius:999px;font-weight:700;font-size:14.5px;transition:filter .2s" style-hover="color:#fff;filter:brightness(1.1)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>Book on WhatsApp</a>
-            <a href="#/contact" onClick="{{ p.talk }}" aria-haspopup="dialog" style="text-align:center;border:1.5px solid #f7d3a8;color:#0f1d33;padding:11px;border-radius:999px;font-weight:700;font-size:14px;transition:border-color .2s,background .2s" style-hover="border-color:#0f1d33;background:#fff8ef;color:#0f1d33">Let's Talk</a>
-          </div>
-        </article>
-      </sc-for>
-    </div>
   </section>
 
   <!-- Approach -->
@@ -855,12 +828,6 @@ img{height:auto}
 
   <!-- Cards -->
   <div style="max-width:1240px;margin:clamp(-130px,-11vw,-90px) auto 0;padding:0 clamp(20px,4vw,40px);position:relative;display:flex;flex-direction:column;gap:24px">
-    <div style="position:sticky;top:0;z-index:20;display:flex;justify-content:center">
-      <div role="tablist" aria-label="Package type" style="display:inline-flex;gap:2px;padding:3px;border-radius:999px;border:1px solid #f7d3a8;background:rgba(255,247,232,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 18px -10px rgba(11,46,89,.35)">
-        <button type="button" role="tab" aria-selected="{{ vegTab.sel }}" aria-controls="veg-packages" onClick="{{ vegTab.pick }}" style="padding:6px clamp(12px,1.6vw,18px);border-radius:999px;border:0;background:{{ vegTab.bg }};color:{{ vegTab.color }};font:inherit;font-weight:600;font-size:13px;line-height:1.3;white-space:nowrap;cursor:pointer;transition:background .25s,color .25s">🥗 {{ vegTab.label }}</button>
-        <button type="button" role="tab" aria-selected="{{ nonVegTab.sel }}" aria-controls="nonveg-packages" onClick="{{ nonVegTab.pick }}" style="padding:6px clamp(12px,1.6vw,18px);border-radius:999px;border:0;background:{{ nonVegTab.bg }};color:{{ nonVegTab.color }};font:inherit;font-weight:600;font-size:13px;line-height:1.3;white-space:nowrap;cursor:pointer;transition:background .25s,color .25s">🍗 {{ nonVegTab.label }}</button>
-      </div>
-    </div>
     <section id="veg-packages" aria-label="Veg Packages" style="scroll-margin-top:56px">
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;align-items:stretch">
       <sc-for list="{{ vegPackages }}" as="p" hint-placeholder-count="4">
@@ -911,37 +878,6 @@ img{height:auto}
         </div>
       </div>
     </article>
-    </section>
-    <section id="nonveg-packages" aria-label="Non-Veg Packages" style="scroll-margin-top:56px;padding-top:clamp(32px,4vw,48px);display:flex;flex-direction:column;gap:24px">
-      <div data-reveal="" style="display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center">
-        <span style="font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#e65c00">Non-Veg</span>
-        <h2 style="margin:0;font-family:'Rozha One',serif;font-weight:400;font-size:clamp(30px,3.8vw,46px);line-height:1.1">🍗 Non-Veg Packages</h2>
-      </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;align-items:stretch">
-      <sc-for list="{{ nonVegPackages }}" as="p" hint-placeholder-count="3">
-        <article data-reveal="" style="background:#fff;border:1px solid #f6e3cc;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 50px -36px rgba(11,46,89,.45);transition:transform .25s,box-shadow .25s" style-hover="transform:translateY(-6px);box-shadow:0 34px 60px -34px rgba(11,46,89,.5)">
-          <div style="height:6px;background:{{ p.accent }}"></div>
-          <div style="padding:26px 24px 22px;display:flex;flex-direction:column;gap:16px;border-bottom:1px dashed #f7d3a8">
-            <div style="display:flex;align-items:center;gap:12px">
-              <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:{{ p.soft }};display:flex;align-items:center;justify-content:center;font-size:24px;flex:none">{{ p.emoji }}</span>
-              <h2 style="margin:0;font-family:'Rozha One',serif;font-weight:400;font-size:24px;line-height:1.15">{{ p.name }}</h2>
-            </div>
-          </div>
-          <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:20px;flex:1">
-            <span style="font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#6a7b91">What’s included</span>
-            <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;flex:1">
-              <sc-for list="{{ p.items }}" as="it" hint-placeholder-count="9">
-                <li style="display:flex;gap:10px;font-size:14.5px;line-height:1.45"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{ p.accent }}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"></path></svg>{{ it }}</li>
-              </sc-for>
-            </ul>
-            <div style="display:flex;flex-direction:column;gap:10px">
-              <a href="{{ p.wa }}" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:10px;background:{{ p.accent }};color:#fff;padding:14px;border-radius:999px;font-weight:700;font-size:14.5px;transition:filter .2s,transform .2s" style-hover="color:#fff;filter:brightness(1.1);transform:translateY(-1px)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>Book on WhatsApp</a>
-              <a href="#/contact" onClick="{{ p.talk }}" aria-haspopup="dialog" style="text-align:center;border:1.5px solid #f7d3a8;color:#0f1d33;padding:12px;border-radius:999px;font-weight:700;font-size:14px;transition:border-color .2s,background .2s" style-hover="border-color:#0f1d33;background:#fff8ef;color:#0f1d33">Let's Talk</a>
-            </div>
-          </div>
-        </article>
-      </sc-for>
-    </div>
     </section>
   </div>
 
@@ -1075,11 +1011,6 @@ img{height:auto}
                   <option value="Gold Veg - ₹550">Gold Veg – ₹550 + Tax</option>
                   <option value="Diamond Veg - ₹600">Diamond Veg – ₹600 + Tax</option>
                   <option value="Platinum Veg - ₹700">Platinum Veg – ₹700 + Tax</option>
-                </optgroup>
-                <optgroup label="Non-Veg Packages">
-                  <option value="Silver Non Veg">Silver Non Veg</option>
-                  <option value="Gold Non Veg">Gold Non Veg</option>
-                  <option value="Diamond Non Veg">Diamond Non Veg</option>
                 </optgroup>
                 <option value="Customised Package - ₹22K onwards (50 people)">Customised Package – ₹22K onwards (50 people)</option>
                 <option value="Custom / Not sure">Not sure yet</option>
@@ -1262,11 +1193,6 @@ img{height:auto}
                 <option value="Diamond Veg - ₹600" style="background:#0b2e59;color:#fff">Diamond Veg – ₹600 + Tax</option>
                 <option value="Platinum Veg - ₹700" style="background:#0b2e59;color:#fff">Platinum Veg – ₹700 + Tax</option>
               </optgroup>
-              <optgroup label="Non-Veg Packages" style="background:#0b2e59;color:#ffc62b">
-                <option value="Silver Non Veg" style="background:#0b2e59;color:#fff">Silver Non Veg</option>
-                <option value="Gold Non Veg" style="background:#0b2e59;color:#fff">Gold Non Veg</option>
-                <option value="Diamond Non Veg" style="background:#0b2e59;color:#fff">Diamond Non Veg</option>
-              </optgroup>
               <option value="Customised Package - ₹22K onwards (50 people)" style="background:#0b2e59;color:#fff">Customised Package – ₹22K onwards (50 people)</option>
               <option value="Custom / Not sure" style="background:#0b2e59;color:#fff">Not sure yet</option>
             </select><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffc62b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;right:16px;top:50%;transform:translateY(-50%);pointer-events:none"><path d="m6 9 6 6 6-6"></path></svg></span>
@@ -1296,7 +1222,7 @@ img{height:auto}
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
   state = { route: this.readRoute(), w: typeof window !== 'undefined' ? window.innerWidth : 1280, menu: false, scrolled: false,
-    form: { name: '', phone: '', occasion: '', package: '', comment: '' }, sent: false, formOpen: false, popupSent: false, unmuted: null, menuCuisine: 0, menuQ: '', pkgType: 'veg' };
+    form: { name: '', phone: '', occasion: '', package: '', comment: '' }, sent: false, formOpen: false, popupSent: false, unmuted: null, menuCuisine: 0, menuQ: '' };
 
   heroImgs = [
     { r: '1280 / 852', src: 'assets/hero-1.png', alt: 'Dwarkamai Catering Services staff at a buffet counter with brass chafing dishes' },
@@ -1516,24 +1442,7 @@ class Component extends DCLogic {
   componentDidMount() {
     this.onHash = () => { this.setState({ route: this.readRoute(), menu: false, unmuted: null }); window.scrollTo(0, 0); };
     this.onResize = () => this.setState({ w: window.innerWidth });
-    this.onScroll = () => {
-      const s = window.scrollY > 8; if (s !== this.state.scrolled) this.setState({ scrolled: s });
-      const nv = document.getElementById('nonveg-packages');
-      if (this.state.route === 'menus' && !this.mbScrolling && !(this.state.menuQ || '').trim()) {
-        let a = -1; const lim = window.innerHeight * 0.45;
-        this.menuBook.forEach((cu, i) => { const el = document.getElementById('mb-sec-' + cu.id); if (el && el.getBoundingClientRect().top < lim) a = i; });
-        if (a >= 0 && a !== this.state.menuCuisine) this.setState({ menuCuisine: a });
-      }
-      if (nv && !this.pkgScrolling) { const t = nv.getBoundingClientRect().top < window.innerHeight * 0.45 ? 'nonveg' : 'veg'; if (t !== this.state.pkgType) this.setState({ pkgType: t }); }
-    };
-    this.goPkg = type => {
-      this.setState({ pkgType: type });
-      const el = document.getElementById(type === 'nonveg' ? 'nonveg-packages' : 'veg-packages');
-      if (!el) return;
-      this.pkgScrolling = true; clearTimeout(this.pkgTimer);
-      this.pkgTimer = setTimeout(() => { this.pkgScrolling = false; }, 900);
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    };
+    this.onScroll = () => { const s = window.scrollY > 8; if (s !== this.state.scrolled) this.setState({ scrolled: s }); };
     this.goMenu = i => {
       this.setState({ menuCuisine: i });
       const el = document.getElementById('mb-sec-' + this.menuBook[i].id);
@@ -1735,22 +1644,12 @@ class Component extends DCLogic {
           { emoji: '💎', name: 'Diamond Veg', price: '₹600', accent: '#0073b2', soft: '#dcf0fb', items: ['Welcome Drink : 01','Starter : 02','Live Chaat : 02','Soup : 01','Dal : 01','Veg Gravy : 02','Dry Veg : 01','Assorted Indian Breads','Rice : 02','Papad','Pickle','Salad','Raita','Sweet : 01','Ice Cream : 01','Water : 20 Ltr Can'] },
           { emoji: '👑', name: 'Platinum Veg', price: '₹700', accent: '#8b34d6', soft: '#f0e3fc', items: ['Welcome Drink : 02','Starter : 03','Live Chaat : 03','Soup : 01','Dal : 01','Veg Gravy : 02','Dry Veg : 01','Assorted Indian Breads','Rice : 02','Papad','Pickle','Salad','Raita','Sweet : 01','Ice Cream : 01','Water : 250 ml Bottle','Noodles & Manchurian'] }
         ]);
-        const nonVeg = mk([
-          { emoji: '🥈', name: 'Silver Non Veg', price: 'Contact', onRequest: true, accent: '#5f6b7a', soft: '#eceff3', items: ['Welcome Drink : 02 Type','Choice of Soup (N1+V1) : 02 Type','Starter (N1 + V1) : 02 Type','Live Chaat : 02 Type','Indian Bread : 02 Type','Gravy Rich Curry : 01 Type','Gravy Non Veg : 01 Type','Dry Assorted Veg : 01 Type','Choice of Pulses : 01 Type','Choice of Flavour Rice : 01 Type','Choice of Raita : 01 Type','Sweet : 02 Type','Choice of Salad : 02 Type','Papad : 01 Type','Pickle : 01 Type','Water : Regular'] },
-          { emoji: '🥇', name: 'Gold Non Veg', price: 'Contact', onRequest: true, accent: '#b8860b', soft: '#ffe6c7', items: ['Welcome Drink : 02 Type','Choice of Soup (N1+V1) : 02 Type','Starter (N1 + V1) : 02 Type','Live Chaat : 02 Type','Indian Bread : 03 Type','Gravy Rich Curry : 02 Type','Gravy Non Veg : 01 Type','Dry Assorted Veg : 01 Type','Choice of Pulses : 01 Type','Choice of White Rice : 01 Type','Choice of Flavour Rice : 01 Type','Choice of Raita : 01 Type','Sweet : 02 Type','Choice of Ice Cream : 01 Type','Choice of Salad : 02 Type','Papad : 01 Type','Pickle : 01 Type','Water : Regular','Additional – Veg Noodles : 01 Type','Additional – Veg Pasta : 01 Type','Additional – Mini Pizza : 01 Type'] },
-          { emoji: '💎', name: 'Diamond Non Veg', price: 'Contact', onRequest: true, accent: '#0073b2', soft: '#dcf0fb', items: ['Welcome Drink : 02 Type','Choice of Soup (N1+V1) : 02 Type','Starter (N2 + V2) : 04 Type','Live Chaat : 03 Type','Indian Bread : 03 Type','Gravy Rich Curry : 02 Type','Gravy Non Veg : 02 Type','Dry Assorted Veg : 01 Type','Choice of Pulses : 01 Type','Choice of White Rice : 01 Type','Choice of Flavour Rice : 01 Type','Chicken Biryani (Halal) : 01 Type','Choice of Raita : 01 Type','Sweet : 02 Type','Choice of Ice Cream : 01 Type','Choice of Salad : 04 Type','Papad : 01 Type','Pickle : 01 Type','Water : Regular','Additional – Veg Noodles : 01 Type','Additional – Veg Pasta : 01 Type','Additional – Mini Pizza : 01 Type'] }
-        ]);
-        const isVeg = this.state.pkgType !== 'nonveg';
-        const tab = on => ({ sel: on ? 'true' : 'false', bg: on ? '#0b2e59' : 'transparent', color: on ? '#fff1df' : '#4b5d74' });
         return {
           vegPackages: veg,
-          nonVegPackages: nonVeg,
           customPackage: {
             wa: 'https://wa.me/919341124544?text=' + encodeURIComponent('Hi Dwarkamai Catering Services, I would like a Customised Package (starts ₹22K onwards for 50 people).'),
             talk: e => { e.preventDefault(); this.lastFocus = document.activeElement; this.setState({ formOpen: true, popupSent: false, menu: false, form: { ...this.state.form, package: 'Customised Package - ₹22K onwards (50 people)' } }); }
           },
-          vegTab: { ...tab(isVeg), label: this.state.w < 480 ? 'Veg' : 'Veg Packages', pick: () => this.goPkg('veg') },
-          nonVegTab: { ...tab(!isVeg), label: this.state.w < 480 ? 'Non-Veg' : 'Non-Veg Packages', pick: () => this.goPkg('nonveg') },
           packageNotes: [
             'The above price includes transportation, service, buffet setup, crockery, cutlery, disposals.',
             'The above price does not include any kind of furniture.',
