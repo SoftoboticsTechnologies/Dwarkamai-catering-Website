@@ -182,8 +182,8 @@ img{height:auto}
           <span style="font-size:13.5px;font-weight:600;color:#4b5d74">Locations in Bangalore</span>
         </div>
         <div style="background:#fff;border:1px solid #f6e3cc;border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:4px">
-          <span style="font-family:'Rozha One',serif;font-size:clamp(32px,3.4vw,42px);line-height:1;color:#e65c00">₹450</span>
-          <span style="font-size:13.5px;font-weight:600;color:#4b5d74">Packages starting per pax</span>
+          <span style="font-family:'Rozha One',serif;font-size:clamp(32px,3.4vw,42px);line-height:1;color:#e65c00">₹500</span>
+          <span style="font-size:13.5px;font-weight:600;color:#4b5d74">Packages starting per pax + Tax</span>
         </div>
     </div>
   </section>
@@ -803,8 +803,8 @@ img{height:auto}
       </div>
       <div data-reveal="" style="background:#ffe6c7;color:#0f1d33;border-radius:26px;padding:clamp(26px,3.4vw,40px);display:flex;flex-direction:column;gap:14px;border:1px solid #fbd38a">
         <span style="font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#e65c00">Prefer a ready package?</span>
-        <h3 style="margin:0;font-family:'Rozha One',serif;font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.15">Per-plate packages from ₹450</h3>
-        <p style="margin:0;font-size:15.5px;line-height:1.65;color:#5c4039">Our Basic, Standard, Premium and Delight packages come with set courses. You choose the dishes for each course from this menu.</p>
+        <h3 style="margin:0;font-family:'Rozha One',serif;font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.15">Per-plate packages from ₹500 + Tax</h3>
+        <p style="margin:0;font-size:15.5px;line-height:1.65;color:#5c4039">Our Silver, Gold, Diamond and Platinum Veg packages (₹500–₹700 + Tax, min. 50 pax) come with set courses. You choose the dishes for each course from this menu. Customised packages start at ₹22K onwards for 50 people.</p>
         <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px">
           <a href="#/pricing" style="display:inline-flex;align-items:center;gap:8px;background:#e65c00;color:#fff;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14.5px;transition:transform .2s,background .2s" style-hover="color:#fff;background:#c94f00;transform:translateY(-2px)">View Packages →</a>
           <a href="tel:+919341124544" style="display:inline-flex;align-items:center;border:1.5px solid #f8c57a;color:#0f1d33;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14.5px" style-hover="color:#e65c00;border-color:#e65c00">Call +91 93411 24544</a>
@@ -886,11 +886,11 @@ img{height:auto}
     <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
       <div style="background:#fff;border:1px solid #f6e3cc;border-radius:20px;padding:22px;display:flex;gap:14px;align-items:center">
         <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#ffe6c7;display:flex;align-items:center;justify-content:center;font-size:22px;flex:none">👥</span>
-        <span style="display:flex;flex-direction:column;gap:2px"><strong style="font-size:16px">Minimum 50 guests</strong><span style="font-size:14px;color:#4b5d74">Custom pricing below 50</span></span>
+        <span style="display:flex;flex-direction:column;gap:2px"><strong style="font-size:16px">Min. guarantee: 50 pax</strong><span style="font-size:14px;color:#4b5d74">All packages are for 50+ guests</span></span>
       </div>
       <div style="background:#fff;border:1px solid #f6e3cc;border-radius:20px;padding:22px;display:flex;gap:14px;align-items:center">
         <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#ffe6c7;display:flex;align-items:center;justify-content:center;font-size:22px;flex:none">🧾</span>
-        <span style="display:flex;flex-direction:column;gap:2px"><strong style="font-size:16px">Per pax + GST</strong><span style="font-size:14px;color:#4b5d74">Priced per plate, GST extra</span></span>
+        <span style="display:flex;flex-direction:column;gap:2px"><strong style="font-size:16px">Per pax + Tax</strong><span style="font-size:14px;color:#4b5d74">Priced per plate, tax extra</span></span>
       </div>
       <div style="background:#fff;border:1px solid #f6e3cc;border-radius:20px;padding:22px;display:flex;gap:14px;align-items:center">
         <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#ffe6c7;display:flex;align-items:center;justify-content:center;font-size:22px;flex:none">✨</span>
@@ -1356,7 +1356,7 @@ class Component extends DCLogic {
             ['Sauces', 'Bechamel Sauce|Dill Sauce|Rosemary Sauce|Cheese Sauce|Napolitana Sauce|Basil Sauce|Florentine Sauce|Cream Sauce|Red-White Italian Sauce|White Wine Sauce|Mexican Sauce|Sun-Dried Tomato Sauce', 'Pastas and vegetables above are tossed in your choice of sauce with the right herbs.'],
             ['Ratatouille', 'Courgette Provencale|Creme Du Barry|Veg Stroganoff|Danish Balls in Dill Sauce|Vegetable a la Rex'],
             ['English Rice', 'Brazilian Rice|Butter Rice|Mexican Rice|Broccoli Rice'],
-            ['From the Oven', 'Au Gratin|Spinach Corn Au Gratin|Vegetable Au Gratin|Macaroni Homard Au Gratin|Cannelloni Bake|Hawaiian Coconut Bake|Imperial Baked Dish|Neroli-Ravioli Au Gratin|Baked Homard with Spaghetti|Cannelloni Neapolitan Style|Epinard Au Gratin|Poha|Assorted Parathas with Curd & Pickle|Khasta Kachori|Samosa|Assorted Pakoda|Cutlet'],
+            ['From the Oven', 'Au Gratin|Spinach Corn Au Gratin|Vegetable Au Gratin|Cannelloni Bake|Hawaiian Coconut Bake|Imperial Baked Dish|Neroli-Ravioli Au Gratin|Cannelloni Neapolitan Style|Epinard Au Gratin|Poha|Assorted Parathas with Curd & Pickle|Khasta Kachori|Samosa|Assorted Pakoda|Cutlet'],
             ['Profiteroles', 'Mini Profiteroles|Croquembouche|Gateau Saint-Honore|Paris-Brest|Strawberry Profiteroles'],
             ['Cookies', 'Shortbread Cookies|Chocolate Chip Cookies|Butter Walnut Cookies|Raisin Bran Cookies|Ginger Bran Cookies|Pinwheels']
           ]],
@@ -1528,12 +1528,6 @@ class Component extends DCLogic {
         { icon: base + 'images/home1.png', title: 'on time services', text: 'We ensure timely delivery and setup for every event—no delays, no stress.' },
         { icon: base + 'images/home2.png', title: 'professional team', text: 'Our experienced staff handles everything with precision, hospitality, and care.' },
         { icon: base + 'images/home3.png', title: 'Tailored Menus', text: 'Tailored food and beverage options to match your event theme, taste, and dietary needs.' }
-      ],
-      homePackages: [
-        { name: 'Basic Package', price: '₹450', items: ['Welcome Drink - 01','Veg Starter - 01','Chaat - 01','Assorted Indian Bread - 02','Curry - 02','Rice - 01','Raita - 01','Sweet - 01','Papad, Salad, Water'] },
-        { name: 'Standard Package', price: '₹500', items: ['Welcome Drink - 01','Veg Starter - 02','Chaat - 01','Veg Noodles - 01','Indian Bread - 02','Curry - 02','Rice - 01','Dal - 01','Raita - 01','Sweet - 01','Papad, Salad, Water'] },
-        { name: 'Premium Package', price: '₹550', items: ['Welcome Drink - 01','Veg Starter - 02','Chaat - 01','Noodles, Manchurian','Indian Bread - 02','Curry - 02','Rice, Dal, Raita','Sweet, Ice-cream','Papad, Salad, Water'] },
-        { name: 'Delight Package', price: '₹650', items: ['Welcome Drink - 02','Soup - 01','Veg Starter - 02','Chaat - 02','Noodles, Manchurian, Pasta','Bread - 03','Curry - 03','Rice - 02','Dal - 01','Raita','Sweet - 02, Ice-cream','Papad, Salad, Water'] }
       ],
       stats: [
         { num: '98%', t: 'Consistently rated 5 stars for quality, punctuality, and professionalism.' },
